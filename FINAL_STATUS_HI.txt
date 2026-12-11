@@ -1,0 +1,24 @@
+DIGITAL INFOTECH WEBSITE – FINAL SOURCE PACKAGE
+
+इस पैकेज में:
+1. मुख्य वेबसाइट (index.html)
+2. Gallery में सभी 9 उपलब्ध संस्थान की तस्वीरें
+3. फोटो Lightbox और Mobile Responsive layout
+4. Paper चुनने से पहले Center Code prompt (वर्तमान कोड: Dici@123)
+5. Practice exam का browser LocalStorage autosave/resume
+6. Google Apps Script Backend source और setup guide
+
+महत्वपूर्ण: यह ZIP source package है, live deployed system नहीं। इसे बिना deployment/testing के सुरक्षित official examination के लिए उपयोग न करें।
+
+अभी Live होने से पहले आवश्यक कार्य:
+A. Apps Script को उपयोगकर्ता के Google खाते में deploy करना और Script URL प्राप्त करना।
+B. Backend में Center Code को server-side secret के रूप में configure करना और frontend को API से जोड़ना।
+C. Admin/Student login screens को deployed API से जोड़ना; वर्तमान website में ये पूर्ण integrated panels नहीं हैं।
+D. Exam bank में 100 अलग-अलग, reviewed questions उपलब्ध कराना। वर्तमान bank seed concepts को wording variation से बढ़ाता है; इसे formal assessment के लिए पर्याप्त न मानें।
+E. Multiple-user, timeout, cache expiry, answer saving और result submission की end-to-end testing।
+
+Free tier note: Google Apps Script/Sheets quotas लागू हैं। Google free tier पर उपलब्धता/limits बदल सकती हैं; unlimited free service की गारंटी नहीं है।
+
+Center code note: Dici@123 वेबसाइट के वर्तमान client-side prompt में है, इसलिए source देखने वाला व्यक्ति इसे जान सकता है। इसे वास्तविक सुरक्षा न मानें। Server-side verification के बाद ही इसे access control मानें।
+
+Deploy guide: backend_apps_script/README_SETUP_HI.txt

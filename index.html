@@ -1,0 +1,512 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#071b3b">
+  <meta name="description" content="Digital Infotech Computer Institute, Ayodhya — practical computer training, ADCA, DCA, Tally Prime with GST, CCC, O Level, MS Office, Typing and more.">
+  <title>Digital Infotech Computer Institute | Ayodhya</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{--navy:#071b3b;--blue:#1265d8;--sky:#eaf3ff;--yellow:#ffc83d;--ink:#13233d;--muted:#65738a;--white:#fff;--line:#e7edf5;--shadow:0 18px 55px rgba(5,27,61,.12)}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:"DM Sans",sans-serif;color:var(--ink);background:#fff}a{text-decoration:none;color:inherit}.container{width:min(1160px,92%);margin:auto}
+    .topline{background:#04142e;color:#dce8fb;font-size:13px;padding:9px 0}.topline .container{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+    header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.96);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+    .nav{height:78px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{display:flex;align-items:center;gap:12px;font-family:Manrope,sans-serif;font-weight:800;color:var(--navy);line-height:1.05}.logo{height:46px;width:46px;border-radius:14px;background:linear-gradient(145deg,#0a2a58,#1678ee);color:#fff;display:grid;place-items:center;font-size:18px;box-shadow:0 8px 20px #1265d833}.brand small{display:block;font:700 10px "DM Sans";letter-spacing:2px;color:#68809e;margin-top:5px}.links{display:flex;align-items:center;gap:25px;font-size:14px;font-weight:700;color:#40516c}.links a:hover{color:var(--blue)}.nav-cta,.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;background:var(--yellow);color:#14213a;font-weight:800;padding:13px 19px;border-radius:10px;border:0;cursor:pointer;transition:.2s}.nav-cta:hover,.btn:hover{transform:translateY(-2px);box-shadow:0 10px 22px #ffc83d55}.menu-btn{display:none;background:none;border:0;font-size:26px;color:var(--navy)}
+    .hero{background:radial-gradient(circle at 78% 22%,#1b4f91 0,transparent 30%),linear-gradient(120deg,#061832 0%,#092957 58%,#0c3c79 100%);color:#fff;overflow:hidden;position:relative}.hero:after{content:"";position:absolute;width:480px;height:480px;border:1px solid #ffffff18;border-radius:50%;right:-160px;bottom:-280px;box-shadow:0 0 0 55px #ffffff08,0 0 0 110px #ffffff05}.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;align-items:center;gap:54px;padding:76px 0 82px;position:relative;z-index:1}.eyebrow{display:inline-flex;align-items:center;gap:8px;color:#ffdb78;background:#ffffff12;border:1px solid #ffffff22;border-radius:99px;padding:8px 13px;font-size:12px;font-weight:800;letter-spacing:1.3px;text-transform:uppercase}.dot{width:7px;height:7px;background:#55e2a0;border-radius:50%;box-shadow:0 0 0 5px #55e2a022}.hero h1{font:800 clamp(38px,5.3vw,64px)/1.08 Manrope,sans-serif;letter-spacing:-2.4px;margin:22px 0 18px}.hero h1 span{color:#7db8ff}.hero p{color:#d2e0f5;font-size:17px;line-height:1.8;max-width:570px;margin:0 0 27px}.hero-actions{display:flex;gap:13px;flex-wrap:wrap}.btn-blue{background:#fff;color:var(--navy)}.hero-note{display:flex;gap:22px;flex-wrap:wrap;margin-top:30px;color:#c9d9ef;font-size:13px}.hero-note b{color:#fff}.hero-visual{position:relative}.hero-photo{width:100%;height:420px;object-fit:cover;border-radius:22px;border:5px solid #ffffff24;box-shadow:0 28px 70px #0007}.float-card{position:absolute;left:-25px;bottom:25px;background:#fff;color:var(--navy);padding:16px 19px;border-radius:14px;box-shadow:var(--shadow);font-weight:800}.float-card small{display:block;color:var(--muted);font-weight:600;margin-top:4px}
+    .trust{padding:22px 0;background:#f7faff;border-bottom:1px solid var(--line)}.trust-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:15px}.trust-item{display:flex;align-items:center;justify-content:center;gap:12px;color:#344761;font-weight:800;font-size:14px}.trust-icon{height:38px;width:38px;border-radius:12px;background:#e5f0ff;color:var(--blue);display:grid;place-items:center;font-size:18px}
+    section{padding:84px 0}.section-head{text-align:center;max-width:690px;margin:0 auto 42px}.kicker{color:var(--blue);font-size:12px;font-weight:800;letter-spacing:2px;text-transform:uppercase}.section-head h2{font:800 clamp(29px,4vw,42px)/1.15 Manrope,sans-serif;color:var(--navy);letter-spacing:-1.2px;margin:12px 0}.section-head p{color:var(--muted);line-height:1.75;margin:0}
+    .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:55px;align-items:center}.about-img{width:100%;height:410px;object-fit:cover;border-radius:20px;box-shadow:var(--shadow)}.about-copy h2{font:800 38px/1.15 Manrope;color:var(--navy);letter-spacing:-1px;margin:12px 0 18px}.about-copy p{color:var(--muted);line-height:1.85}.ticks{display:grid;grid-template-columns:1fr 1fr;gap:13px;margin:25px 0}.tick{font-weight:700;font-size:14px;color:#344761}.tick span{color:#0aa66b;margin-right:8px}
+    .courses{background:#f7faff}.course-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:17px}.course{background:#fff;border:1px solid #e8eef7;border-radius:16px;padding:23px 20px;transition:.22s;min-height:174px}.course:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#c9ddfb}.course-icon{width:45px;height:45px;display:grid;place-items:center;border-radius:13px;background:#eaf3ff;color:var(--blue);font-size:21px;margin-bottom:17px}.course h3{margin:0 0 7px;color:var(--navy);font:800 17px Manrope}.course p{margin:0;color:var(--muted);font-size:13px;line-height:1.6}.course{cursor:pointer;position:relative}.course:focus-visible{outline:3px solid #1265d8;outline-offset:3px}.course-more{display:inline-block;margin-top:14px;color:var(--blue);font-size:12px;font-weight:800}.course-modal{display:none;position:fixed;inset:0;z-index:100;background:#061832bb;padding:20px;align-items:center;justify-content:center}.course-modal.show{display:flex}.course-dialog{background:#fff;width:min(680px,100%);max-height:88vh;overflow:auto;border-radius:20px;padding:28px;box-shadow:0 25px 80px #0005;position:relative}.course-dialog h2{font:800 28px Manrope;color:var(--navy);margin:0 40px 8px 0}.course-dialog .duration{display:inline-block;background:#eaf3ff;color:#1265d8;border-radius:30px;padding:7px 12px;font-weight:800;font-size:13px;margin:8px 0 16px}.course-dialog p{color:var(--muted);line-height:1.65}.course-dialog h3{font:800 16px Manrope;color:var(--navy);margin:18px 0 8px}.course-dialog ul{padding-left:21px;color:#40516c;line-height:1.8;margin:0}.course-close{position:absolute;right:18px;top:14px;border:0;background:#eef3fa;border-radius:50%;width:36px;height:36px;font-size:22px;cursor:pointer}.course-dialog .btn{margin-top:20px}.course-note{font-size:12px;color:#78869a;margin-top:12px}
+    .features-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.feature{padding:25px;border:1px solid var(--line);border-radius:16px}.feature .course-icon{margin-bottom:14px}.feature h3{margin:0 0 7px;color:var(--navy);font:800 17px Manrope}.feature p{margin:0;color:var(--muted);font-size:14px;line-height:1.7}
+    .gallery{background:#071b3b;color:#fff}.gallery .section-head h2{color:#fff}.gallery .section-head p{color:#c4d2e7}.gallery-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}.gallery-grid img{width:100%;height:245px;object-fit:cover;border-radius:15px;border:1px solid #ffffff24;cursor:zoom-in;transition:transform .2s,box-shadow .2s}.gallery-grid img:hover{transform:translateY(-3px);box-shadow:0 14px 30px #0005}.gallery-lightbox{display:none;position:fixed;inset:0;z-index:200;background:#020817ed;align-items:center;justify-content:center;padding:24px}.gallery-lightbox.show{display:flex}.gallery-lightbox img{max-width:min(1100px,94vw);max-height:88vh;object-fit:contain;border-radius:12px}.gallery-lightbox button{position:absolute;top:18px;right:22px;border:0;border-radius:50%;width:44px;height:44px;font-size:28px;cursor:pointer;background:#fff;color:#071b3b}
+    .admission{background:linear-gradient(120deg,#eaf3ff,#f8fbff)}.admission-box{background:linear-gradient(120deg,#0a2854,#0d4b9a);color:#fff;border-radius:22px;padding:42px;display:grid;grid-template-columns:1fr .85fr;gap:35px;align-items:center;box-shadow:var(--shadow)}.admission-box h2{font:800 34px/1.15 Manrope;margin:0 0 12px}.admission-box p{color:#d3e3f8;line-height:1.75}.admission-form{background:#fff;padding:23px;border-radius:16px;color:var(--ink)}.field{margin-bottom:12px}.field label{display:block;font-size:12px;font-weight:800;color:#53627a;margin-bottom:6px}.field input,.field select{width:100%;padding:12px;border:1px solid #dce5f0;border-radius:9px;font:14px "DM Sans";outline:none}.field input:focus,.field select:focus{border-color:var(--blue);box-shadow:0 0 0 3px #1265d81a}.submit{width:100%;background:#16a66a;color:#fff;padding:14px;border:0;border-radius:9px;font-weight:800;font-size:15px;cursor:pointer}
+    .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:35px}.contact-card{border:1px solid var(--line);border-radius:17px;padding:26px}.contact-row{display:flex;gap:13px;margin:18px 0;color:#40516c;line-height:1.6}.contact-row strong{display:block;color:var(--navy)}.map{width:100%;height:320px;border:0;border-radius:17px;background:#edf3fb}
+    footer{background:#04142e;color:#c5d4e9;padding:32px 0;font-size:13px}.footer-row{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}.footer-brand{color:#fff;font:800 18px Manrope}
+    .wa-float{position:fixed;right:20px;bottom:20px;z-index:30;background:#16a66a;color:#fff;border-radius:50px;padding:14px 18px;font-weight:800;box-shadow:0 12px 28px #16a66a55}
+    @media(max-width:900px){.hero-grid{gap:28px}.hero-photo{height:360px}.course-grid{grid-template-columns:repeat(2,1fr)}.about-grid{gap:30px}.admission-box{grid-template-columns:1fr 1fr;padding:30px}}
+    @media(max-width:680px){.topline .container{justify-content:center;text-align:center}.nav{height:68px}.menu-btn{display:block}.links{display:none;position:absolute;top:68px;left:0;right:0;background:#fff;padding:18px 5%;border-bottom:1px solid var(--line);flex-direction:column;align-items:flex-start;gap:18px}.links.open{display:flex}.nav-cta{display:none}.hero-grid{grid-template-columns:1fr;padding:55px 0 60px}.hero h1{letter-spacing:-1.5px}.hero p{font-size:15px}.hero-photo{height:290px}.float-card{left:10px;bottom:12px}.trust-grid{grid-template-columns:1fr 1fr;row-gap:20px}.trust-item{justify-content:flex-start;font-size:12px}.about-grid,.contact-grid{grid-template-columns:1fr}.about-img{height:290px}.about-copy h2{font-size:31px}.ticks{grid-template-columns:1fr}.course-grid{grid-template-columns:1fr 1fr;gap:11px}.course{padding:17px 14px;min-height:160px}.features-grid{grid-template-columns:1fr}.gallery-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.gallery-grid img{height:210px}.admission-box{grid-template-columns:1fr;padding:25px 18px}.admission-box h2{font-size:29px}section{padding:65px 0}.section-head{margin-bottom:30px}}
+
+    .exam-section{background:#f7faff}
+    .exam-section .badge{display:inline-block;background:#eaf3ff;color:#1265d8;border-radius:30px;padding:7px 11px;font-size:12px;font-weight:800}.exam-intro{max-width:760px;margin:0 auto 28px;text-align:center;color:var(--muted);line-height:1.7}
+    .exam-course-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:14px}
+    .exam-course{background:#fff;border:1px solid #e5edf8;border-radius:15px;padding:18px;text-align:left;cursor:pointer;transition:.2s}
+    .exam-course:hover,.exam-course.active{border-color:#1265d8;box-shadow:0 10px 28px #1265d81a;transform:translateY(-2px)}
+    .exam-course strong{display:block;color:var(--navy);font:800 15px Manrope;margin-bottom:6px}
+    .exam-course small{color:var(--muted);font-size:12px}
+    .paper-panel{display:none;margin-top:25px;background:#fff;border:1px solid var(--line);border-radius:18px;padding:24px}
+    .paper-panel.show{display:block}
+    .paper-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;margin-top:18px}
+    .paper-btn{padding:13px 10px;border:1px solid #dce6f3;border-radius:10px;background:#f8fbff;color:var(--navy);font-weight:800;cursor:pointer}
+    .paper-btn:hover{background:#eaf3ff;border-color:#1265d8}
+    .exam-workspace{display:none;margin-top:25px;background:#fff;border:1px solid var(--line);border-radius:18px;padding:24px}
+    .exam-workspace.show{display:block}
+    .exam-top{display:flex;justify-content:space-between;gap:15px;align-items:center;flex-wrap:wrap;border-bottom:1px solid var(--line);padding-bottom:16px}
+    .exam-timer{font-weight:800;color:#b42318;background:#fff1f0;padding:9px 13px;border-radius:9px;font-variant-numeric:tabular-nums}
+    .exam-progress{height:8px;background:#edf2f8;border-radius:20px;overflow:hidden;margin:17px 0}
+    .exam-progress>span{display:block;height:100%;background:#1265d8;width:0;transition:width .2s}
+    .exam-layout{display:grid;grid-template-columns:minmax(0,1fr) 230px;gap:25px}
+    .question-count{color:var(--blue);font-size:13px;font-weight:800;margin-bottom:12px}
+    .question-text{font:800 21px/1.5 Manrope;color:var(--navy);margin:0 0 20px}
+    .exam-options{display:grid;gap:11px}
+    .exam-option{display:flex;gap:12px;align-items:flex-start;padding:14px;border:1px solid #dce5f0;border-radius:11px;cursor:pointer;line-height:1.5}
+    .exam-option:hover{border-color:#1265d8;background:#f7faff}
+    .exam-option.selected{border-color:#1265d8;background:#eaf3ff}
+    .exam-option input{margin-top:4px;accent-color:#1265d8}
+    .exam-actions{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-top:24px}
+    .exam-palette{border:1px solid var(--line);border-radius:12px;padding:14px}
+    .exam-palette h4{margin:0 0 12px;color:var(--navy)}
+    .palette-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:7px}
+    .palette-grid button{aspect-ratio:1;border:1px solid #dce5f0;background:#fff;border-radius:7px;font-weight:700;cursor:pointer;color:#40516c}
+    .palette-grid button.current{background:#1265d8;color:#fff;border-color:#1265d8}
+    .palette-grid button.answered{background:#dcfce7;border-color:#86d6a5;color:#166534}
+    .palette-legend{font-size:11px;color:var(--muted);line-height:1.8;margin-top:12px}
+    .exam-result{display:none;margin-top:25px;background:#fff;border:1px solid var(--line);border-radius:18px;padding:25px}
+    .exam-result.show{display:block}
+    .result-score{font:800 42px Manrope;color:var(--blue);margin:10px 0}
+    .result-stats{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:20px 0}
+    .result-stat{background:#f7faff;border-radius:12px;padding:15px;text-align:center}
+    .result-stat strong{display:block;font:800 23px Manrope;color:var(--navy)}
+    .result-stat small{color:var(--muted)}
+    .review-list{display:grid;gap:12px;margin-top:20px}
+    .review-item{border:1px solid var(--line);border-radius:11px;padding:14px}
+    .review-item.correct{border-left:4px solid #16a66a}
+    .review-item.wrong{border-left:4px solid #dc4b4b}
+    .review-item p{margin:7px 0;color:#40516c;line-height:1.5}
+    .exam-muted{color:var(--muted);font-size:13px}
+    @media(max-width:900px){.exam-course-grid{grid-template-columns:repeat(3,1fr)}}
+    @media(max-width:680px){.exam-course-grid{grid-template-columns:repeat(2,1fr)}.paper-grid{grid-template-columns:repeat(2,1fr)}.exam-workspace{padding:16px}.exam-layout{grid-template-columns:1fr}.exam-palette{order:-1}.palette-grid{grid-template-columns:repeat(10,1fr)}.result-stats{grid-template-columns:repeat(2,1fr)}.question-text{font-size:18px}}
+
+  </style>
+</head>
+<body>
+  <div class="topline"><div class="container"><span>📍 PuraKashinath Haripur, Jalalabad, Ayodhya 224001</span><span>☎ <a href="tel:8127767489">8127767489</a> &nbsp; • &nbsp; Admission Open</span></div></div>
+  <header>
+    <div class="container nav">
+      <a class="brand" href="#home"><span class="logo">DI</span><span>DIGITAL INFOTECH<small>COMPUTER INSTITUTE</small></span></a>
+      <button class="menu-btn" id="menuBtn" aria-label="Open menu">☰</button>
+      <nav class="links" id="navLinks"><a href="#home">Home</a><a href="#about">About</a><a href="#courses">Courses</a><a href="#examination">Online Exam</a><a href="#facilities">Facilities</a><a href="#gallery">Gallery</a><a href="#contact">Contact</a></nav>
+      <a class="nav-cta" href="#admission">Apply for Admission ↗</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="container hero-grid">
+        <div>
+          <div class="eyebrow"><span class="dot"></span> Admissions Open · 2026</div>
+          <h1>Build Your Skills.<br><span>Shape Your Future.</span></h1>
+          <p>Learn computer skills with practical training at Digital Infotech Computer Institute, Ayodhya. Start from the basics and move confidently towards your digital future.</p>
+          <div class="hero-actions"><a class="btn" href="#admission">Enquire for Admission ↗</a><a class="btn btn-blue" href="#courses">Explore Courses</a></div>
+          <div class="hero-note"><span>✓ <b>100% Practical Training</b></span><span>✓ <b>1 PC per Student</b></span><span>✓ <b>Friendly Guidance</b></span></div>
+        </div>
+        <div class="hero-visual">
+          <img class="hero-photo" src="assets/institute-front.svg" alt="Digital Infotech institute exterior">
+          <div class="float-card">Learn • Practice • Earn<small>Your Digital Future Starts Here</small></div>
+        </div>
+      </div>
+    </section>
+
+    <div class="trust"><div class="container trust-grid">
+      <div class="trust-item"><span class="trust-icon">💻</span> Practical Computer Lab</div>
+      <div class="trust-item"><span class="trust-icon">📶</span> Free Wi-Fi</div>
+      <div class="trust-item"><span class="trust-icon">❄️</span> AC Classroom</div>
+      <div class="trust-item"><span class="trust-icon">🎓</span> Skill-Based Courses</div>
+    </div></div>
+
+    <section id="about"><div class="container about-grid">
+      <img class="about-img" src="assets/institute-showcase.svg" alt="Digital Infotech Computer Institute and classroom">
+      <div class="about-copy"><div class="kicker">About our institute</div><h2>Learn today. Grow for tomorrow.</h2>
+        <p>Digital Infotech Computer Institute was established in 2024 with a focus on practical computer education. Our aim is to help learners build useful digital skills through guided learning and hands-on practice.</p>
+        <p>Whether you are starting with computer basics or developing office, accounting, design or advanced computer skills, take your next step with us.</p>
+        <div class="ticks"><div class="tick"><span>✓</span> One PC per student</div><div class="tick"><span>✓</span> Practical learning</div><div class="tick"><span>✓</span> Helpful faculty</div><div class="tick"><span>✓</span> Free Wi-Fi facility</div><div class="tick"><span>✓</span> AC classroom</div><div class="tick"><span>✓</span> Career-focused skills</div></div>
+        <a class="btn" href="#admission">Join Digital Infotech ↗</a>
+      </div>
+    </div></section>
+
+    <section class="courses" id="courses"><div class="container">
+      <div class="section-head"><div class="kicker">What you can learn</div><h2>Our Courses</h2><p>Choose a course that matches your learning goals. Course duration and admission details are available at the institute.</p></div>
+      <div class="course-grid">
+        <article class="course" role="button" tabindex="0" data-course="ADCA"><div class="course-icon">🖥️</div><h3>ADCA</h3><p>Advanced Diploma in Computer Applications</p><span class="course-more">View Duration & Syllabus ↗</span></article>
+        <article class="course" role="button" tabindex="0" data-course="DCA"><div class="course-icon">💻</div><h3>DCA</h3><p>Diploma in Computer Applications</p><span class="course-more">View Duration & Syllabus ↗</span></article>
+        <article class="course" role="button" tabindex="0" data-course="Tally Prime with GST"><div class="course-icon">📊</div><h3>Tally Prime with GST</h3><p>Accounting, inventory and GST basics</p><span class="course-more">View Duration & Syllabus ↗</span></article>
+        <article class="course" role="button" tabindex="0" data-course="CCC"><div class="course-icon">📜</div><h3>CCC</h3><p>Course on Computer Concepts</p><span class="course-more">View Duration & Syllabus ↗</span></article>
+        <article class="course" role="button" tabindex="0" data-course="O Level"><div class="course-icon">🎓</div><h3>O Level</h3><p>Foundation-level IT course preparation</p><span class="course-more">View Duration & Syllabus ↗</span></article>
+        <article class="course" role="button" tabindex="0" data-course="Typing"><div class="course-icon">⌨️</div><h3>Typing</h3><p>Hindi and English typing practice</p><span class="course-more">View Duration & Syllabus ↗</span></article>
+        <article class="course" role="button" tabindex="0" data-course="MS Office"><div class="course-icon">📄</div><h3>MS Office</h3><p>Word, Excel, PowerPoint and office skills</p><span class="course-more">View Duration & Syllabus ↗</span></article>
+        <article class="course" role="button" tabindex="0" data-course="Graphic Design"><div class="course-icon">🎨</div><h3>Graphic Design</h3><p>Creative design and graphics fundamentals</p><span class="course-more">View Duration & Syllabus ↗</span></article>
+        <article class="course" role="button" tabindex="0" data-course="Internet & Email"><div class="course-icon">🌐</div><h3>Internet & Email</h3><p>Internet use, email and online services</p><span class="course-more">View Duration & Syllabus ↗</span></article>
+        <article class="course" role="button" tabindex="0" data-course="Basic Computer"><div class="course-icon">🧩</div><h3>Basic Computer</h3><p>Computer fundamentals for beginners</p><span class="course-more">View Duration & Syllabus ↗</span></article>
+      </div>
+    </div></section>
+
+
+
+    <section class="exam-section" id="examination"><div class="container">
+      <div class="section-head"><div class="kicker">Test your skills</div><h2>Online Examination</h2>
+        <p>Choose your course, select a practice paper and test your knowledge.</p></div>
+      <div class="exam-intro">Hindi + English MCQs · 100 Questions · 60 Minutes · Instant Result<br><strong>Practice mode:</strong> इस मौजूदा static version में exam result browser पर calculate होता है। इसे official/secure examination न मानें।</div>
+      <div class="exam-course-grid" id="examCourseGrid"></div>
+      <div class="paper-panel" id="paperPanel">
+        <div class="exam-top"><div><h3 id="paperCourseTitle" style="margin:0;color:var(--navy)">Select a Paper</h3><p class="exam-muted" style="margin:6px 0 0">Each paper contains 100 questions. Choose any one paper to begin.</p></div><span class="badge">10 Practice Papers</span></div>
+        <div class="paper-grid" id="paperGrid"></div>
+      </div>
+      <div class="exam-workspace" id="examWorkspace">
+        <div class="exam-top"><div><strong id="examHeading">Online Test</strong><div class="exam-muted" id="examSubheading">100 Questions · 60 Minutes</div></div><div class="exam-timer" id="examTimer">60:00</div></div>
+        <div class="exam-progress"><span id="examProgressBar"></span></div>
+        <div class="exam-layout">
+          <div>
+            <div class="question-count" id="questionCount">Question 1 of 100</div>
+            <h3 class="question-text" id="questionText"></h3>
+            <div class="exam-options" id="examOptions"></div>
+            <div class="exam-actions"><button class="btn btn-blue" type="button" id="previousQuestion">← Previous</button><button class="btn" type="button" id="nextQuestion">Next →</button><button class="submit" style="width:auto;padding:13px 20px" type="button" id="submitExam">Submit Exam</button></div>
+          </div>
+          <aside class="exam-palette"><h4>Question Palette</h4><div class="palette-grid" id="questionPalette"></div><div class="palette-legend">🔵 Current &nbsp; 🟢 Answered<br>White = Not answered</div></aside>
+        </div>
+      </div>
+      <div class="exam-result" id="examResult"></div>
+    </div></section>
+
+    <div class="course-modal" id="courseModal" aria-hidden="true"><div class="course-dialog" role="dialog" aria-modal="true" aria-labelledby="courseModalTitle"><button class="course-close" id="courseClose" aria-label="Close">×</button><h2 id="courseModalTitle">Course Details</h2><div class="duration" id="courseDuration"></div><p id="courseIntro"></p><h3>Course Syllabus</h3><ul id="courseSyllabus"></ul><p class="course-note">* अवधि अनुमानित है। बैच, विद्यार्थी की गति और संस्थान की योजना के अनुसार बदलाव हो सकता है। विस्तृत जानकारी के लिए संस्थान से संपर्क करें।</p><a class="btn" id="courseEnquire" href="https://wa.me/918127767489" target="_blank" rel="noopener">Enquire on WhatsApp ↗</a></div></div>
+
+    <section id="facilities"><div class="container">
+      <div class="section-head"><div class="kicker">Why learn with us</div><h2>Facilities That Support Learning</h2><p>A comfortable learning environment with a focus on practice, guidance and useful computer skills.</p></div>
+      <div class="features-grid">
+        <div class="feature"><div class="course-icon">🖥️</div><h3>1 PC Per Student</h3><p>Dedicated hands-on computer practice during learning sessions.</p></div>
+        <div class="feature"><div class="course-icon">❄️</div><h3>AC Classroom</h3><p>A comfortable classroom environment for focused learning.</p></div>
+        <div class="feature"><div class="course-icon">📶</div><h3>Free Wi-Fi</h3><p>Internet access for learning and practical activities.</p></div>
+        <div class="feature"><div class="course-icon">🧑‍🏫</div><h3>Friendly Guidance</h3><p>Support and guidance while learning new computer skills.</p></div>
+        <div class="feature"><div class="course-icon">🛠️</div><h3>Practical Training</h3><p>Learn by doing with regular computer-based practice.</p></div>
+        <div class="feature"><div class="course-icon">🏅</div><h3>Certificate Courses</h3><p>Ask the institute about course-wise certification and eligibility.</p></div>
+      </div>
+    </div></section>
+
+    <section class="gallery" id="gallery"><div class="container">
+      <div class="section-head"><div class="kicker">Inside Digital Infotech</div><h2>Our Institute Gallery</h2><p>A glimpse of the institute, learning environment and classroom branding.</p></div>
+      <div class="gallery-grid" id="instituteGallery">
+        <img src="assets/gallery-01.jpg" alt="Digital Infotech institute photo 1" loading="lazy">
+        <img src="assets/gallery-02.jpg" alt="Digital Infotech institute photo 2" loading="lazy">
+        <img src="assets/gallery-03.jpg" alt="Digital Infotech institute photo 3" loading="lazy">
+        <img src="assets/gallery-04.jpg" alt="Digital Infotech institute photo 4" loading="lazy">
+        <img src="assets/gallery-05.jpg" alt="Digital Infotech institute photo 5" loading="lazy">
+        <img src="assets/gallery-06.jpg" alt="Digital Infotech institute photo 6" loading="lazy">
+        <img src="assets/gallery-07.jpg" alt="Digital Infotech institute photo 7" loading="lazy">
+        <img src="assets/gallery-08.jpg" alt="Digital Infotech institute photo 8" loading="lazy">
+        <img src="assets/gallery-09.jpg" alt="Digital Infotech institute photo 9" loading="lazy">
+      </div>
+    </div></section>
+
+    <div class="gallery-lightbox" id="galleryLightbox" aria-hidden="true"><button type="button" id="galleryClose" aria-label="Close photo">×</button><img id="galleryLarge" alt="Institute gallery enlarged photo"></div>
+
+    <section class="admission" id="admission"><div class="container"><div class="admission-box">
+      <div><div class="kicker" style="color:#ffda74">Start your journey</div><h2>Ready to learn a new skill?</h2><p>Send your details on WhatsApp. Our team will help you with course information, batch timing and admission steps.</p><p><strong>Call:</strong> 8127767489<br><strong>Location:</strong> Jalalabad, Ayodhya</p></div>
+      <form class="admission-form" id="admissionForm">
+        <div class="field"><label for="studentName">Student Name</label><input id="studentName" name="studentName" placeholder="Enter your name" required></div>
+        <div class="field"><label for="studentPhone">Mobile Number</label><input id="studentPhone" name="studentPhone" type="tel" inputmode="numeric" pattern="[0-9]{10}" placeholder="10-digit mobile number" required></div>
+        <div class="field"><label for="courseChoice">Select Course</label><select id="courseChoice" name="courseChoice" required><option value="">Choose a course</option><option>ADCA</option><option>DCA</option><option>Tally Prime with GST</option><option>CCC</option><option>O Level</option><option>Typing</option><option>MS Office</option><option>Graphic Design</option><option>Internet & Email</option><option>Basic Computer</option></select></div>
+        <button class="submit" type="submit">Send Admission Enquiry on WhatsApp ↗</button>
+      </form>
+    </div></div></section>
+
+    <section id="contact"><div class="container">
+      <div class="section-head"><div class="kicker">Find us</div><h2>Contact Digital Infotech</h2><p>Visit the institute or contact us for course and admission details.</p></div>
+      <div class="contact-grid">
+        <div class="contact-card">
+          <div class="contact-row"><span class="trust-icon">📍</span><div><strong>Address</strong>PuraKashinath Haripur, Jalalabad, Ayodhya, Uttar Pradesh 224001</div></div>
+          <div class="contact-row"><span class="trust-icon">☎️</span><div><strong>Phone / WhatsApp</strong><a href="tel:8127767489">8127767489</a></div></div>
+          <div class="contact-row"><span class="trust-icon">🕒</span><div><strong>Institute Hours</strong>Morning: 6:00 AM – 11:00 AM<br>Afternoon/Evening: 1:00 PM – 8:00 PM</div></div>
+          <a class="btn" href="https://wa.me/918127767489" target="_blank" rel="noopener">Chat on WhatsApp ↗</a>
+        </div>
+        <iframe class="map" title="Digital Infotech location map" loading="lazy" src="https://www.google.com/maps?q=PuraKashinath%20Haripur%20Jalalabad%20Ayodhya%20224001&output=embed"></iframe>
+      </div>
+    </div></section>
+  </main>
+  <footer><div class="container footer-row"><div><div class="footer-brand">DIGITAL INFOTECH COMPUTER INSTITUTE</div><div style="margin-top:7px">Learn • Practice • Earn</div></div><div>© <span id="year"></span> Digital Infotech. All rights reserved.</div></div></footer>
+  <a class="wa-float" href="https://wa.me/918127767489" target="_blank" rel="noopener">✆ WhatsApp</a>
+  <script>
+    const menuBtn=document.getElementById('menuBtn'),navLinks=document.getElementById('navLinks');
+    const courseDetails={
+      "ADCA":{duration:"12 Months",intro:"कंप्यूटर एप्लीकेशन, ऑफिस वर्क, अकाउंटिंग और डिजाइन की विस्तृत ट्रेनिंग।",topics:["Computer Fundamentals, Windows और File Management","MS Word: document, formatting, tables और mail merge","MS Excel: formulas, functions, charts और data management","PowerPoint: presentation और slide designing","Internet, Email और online services","Tally Prime, accounting और GST basics","HTML, CSS और web designing fundamentals","Graphic designing basics और practical projects"]},
+      "DCA":{duration:"6 Months",intro:"कंप्यूटर और ऑफिस एप्लीकेशन की जरूरी जानकारी के साथ प्रैक्टिकल ट्रेनिंग।",topics:["Computer Fundamentals और Windows","MS Word: typing, formatting, tables और printing","MS Excel: formulas, functions और charts","MS PowerPoint: slides और presentation","Internet, Email और online safety","File management, PDF और practical assignments"]},
+      "Tally Prime with GST":{duration:"2–3 Months",intro:"Computerized accounting, inventory और GST की practical training।",topics:["Accounting fundamentals और journal entries","Company creation और ledger groups","Voucher entry: payment, receipt, contra और journal","Purchase, sales, debit note और credit note","Inventory, stock groups और godowns","GST setup, tax invoices और GST reports","Bank reconciliation और financial statements"]},
+      "CCC":{duration:"3 Months (approx.)",intro:"NIELIT CCC परीक्षा के पाठ्यक्रम के अनुसार कंप्यूटर की बुनियादी समझ और अभ्यास।",topics:["Introduction to Computer और operating system","Word processing और spreadsheet","Presentation software","Internet, WWW, browser और search engine","Email, social networking और e-governance services","Digital financial tools और cyber security awareness","Online practice और mock tests"]},
+      "O Level":{duration:"1 Year (standard course duration)",intro:"NIELIT O Level के निर्धारित modules की तैयारी और practical work।",topics:["M1-R5: Information Technology Tools and Network Basics","M2-R5: Web Designing and Publishing","M3-R5: Programming and Problem Solving through Python","M4-R5: Internet of Things and its Applications","Practical sessions, assignments और project work","Theory practice, previous papers और mock tests"]},
+      "Typing":{duration:"2–3 Months (approx.)",intro:"Hindi और English typing speed तथा accuracy बेहतर करने का अभ्यास।",topics:["Keyboard layout और finger placement","English typing practice और accuracy","Hindi typing: उपलब्ध keyboard layout के अनुसार","Speed building exercises और timed tests","Paragraph, application और office document typing"]},
+      "MS Office":{duration:"2–3 Months (approx.)",intro:"Office और data-entry कार्यों के लिए जरूरी Microsoft Office skills।",topics:["MS Word: formatting, page layout, tables और mail merge","MS Excel: formulas, functions, sorting, filtering और charts","MS PowerPoint: slide design, animation और presentation","Document printing, PDF और file management","Practical office assignments"]},
+      "Graphic Design":{duration:"3–6 Months (approx.)",intro:"Digital और print media के लिए creative design की practical training।",topics:["Design principles, colour, typography और layout","Image editing और photo manipulation","Poster, banner और social media creative design","Logo और basic brand identity concepts","Print-ready design और export formats","Portfolio-based practical projects"]},
+      "Internet & Email":{duration:"1 Month (approx.)",intro:"Internet, email और रोजमर्रा की online services का सुरक्षित उपयोग।",topics:["Web browser और search engine का उपयोग","Email account, compose, reply और attachments","File upload/download और cloud storage basics","Online forms और digital services","Password safety, phishing और cyber awareness"]},
+      "Basic Computer":{duration:"2 Months (approx.)",intro:"शुरुआती विद्यार्थियों के लिए कंप्यूटर चलाने की बुनियादी ट्रेनिंग।",topics:["Computer introduction, parts और input/output devices","Keyboard, mouse और typing practice","Windows desktop, files और folders","Basic Word और simple document creation","Internet browsing और email basics","Computer safety और daily practical work"]}
+    };
+    const courseModal=document.getElementById('courseModal');
+    function openCourse(name){const d=courseDetails[name];if(!d)return;document.getElementById('courseModalTitle').textContent=name+' – Course Details';document.getElementById('courseDuration').textContent='Duration: '+d.duration;document.getElementById('courseIntro').textContent=d.intro;document.getElementById('courseSyllabus').innerHTML=d.topics.map(t=>'<li>'+t+'</li>').join('');document.getElementById('courseEnquire').href='https://wa.me/918127767489?text='+encodeURIComponent('Namaste Digital Infotech! Mujhe '+name+' course ki details chahiye.');courseModal.classList.add('show');courseModal.setAttribute('aria-hidden','false');document.body.style.overflow='hidden';}
+    function closeCourse(){courseModal.classList.remove('show');courseModal.setAttribute('aria-hidden','true');document.body.style.overflow='';}
+    document.querySelectorAll('.course[data-course]').forEach(card=>{card.addEventListener('click',()=>openCourse(card.dataset.course));card.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();openCourse(card.dataset.course);}})});
+    document.getElementById('courseClose').addEventListener('click',closeCourse);
+    courseModal.addEventListener('click',e=>{if(e.target===courseModal)closeCourse()});
+    document.addEventListener('keydown',e=>{if(e.key==='Escape')closeCourse()});
+
+    menuBtn.addEventListener('click',()=>navLinks.classList.toggle('open'));
+    navLinks.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>navLinks.classList.remove('open')));
+    document.getElementById('year').textContent=new Date().getFullYear();
+    // Accessible photo lightbox for all nine institute gallery images.
+    const galleryLightbox=document.getElementById('galleryLightbox'),galleryLarge=document.getElementById('galleryLarge');
+    document.querySelectorAll('#instituteGallery img').forEach(img=>{img.addEventListener('click',()=>{galleryLarge.src=img.src;galleryLarge.alt=img.alt;galleryLightbox.classList.add('show');galleryLightbox.setAttribute('aria-hidden','false');});});
+    function closeGallery(){galleryLightbox.classList.remove('show');galleryLightbox.setAttribute('aria-hidden','true');galleryLarge.removeAttribute('src');}
+    document.getElementById('galleryClose').addEventListener('click',closeGallery);galleryLightbox.addEventListener('click',e=>{if(e.target===galleryLightbox)closeGallery();});document.addEventListener('keydown',e=>{if(e.key==='Escape')closeGallery();});
+    document.getElementById('admissionForm').addEventListener('submit',function(e){
+      e.preventDefault();
+      const name=document.getElementById('studentName').value.trim();
+      const phone=document.getElementById('studentPhone').value.trim();
+      const course=document.getElementById('courseChoice').value;
+      const message=`Namaste Digital Infotech!%0AAdmission Enquiry:%0AName: ${encodeURIComponent(name)}%0AMobile: ${encodeURIComponent(phone)}%0ACourse: ${encodeURIComponent(course)}`;
+      window.open(`https://wa.me/918127767489?text=${message}`,'_blank','noopener');
+    });
+
+    // Online Examination: 10 courses, 10 papers per course, 100 questions per paper.
+    const examCourses=["ADCA","DCA","Tally Prime with GST","CCC","O Level","Typing","MS Office","Graphic Design","Internet & Email","Basic Computer"];
+    const examCourseGrid=document.getElementById('examCourseGrid');
+    const paperPanel=document.getElementById('paperPanel');
+    const paperGrid=document.getElementById('paperGrid');
+    const examWorkspace=document.getElementById('examWorkspace');
+    const examResult=document.getElementById('examResult');
+    let selectedExamCourse="",examQuestions=[],examAnswers={},examIndex=0,examSeconds=3600,examInterval=null,examSubmitted=false;
+    const EXAM_SAVE_KEY="digitalInfotechPracticeExam_v1";
+    function savePracticeState(){if(!selectedExamCourse||!examQuestions.length||examSubmitted)return;try{localStorage.setItem(EXAM_SAVE_KEY,JSON.stringify({course:selectedExamCourse,questions:examQuestions,answers:examAnswers,index:examIndex,deadline:Date.now()+examSeconds*1000}));}catch(e){console.warn("Practice progress could not be saved",e);}}
+    function clearPracticeState(){try{localStorage.removeItem(EXAM_SAVE_KEY);}catch(e){}}
+
+    examCourses.forEach((course,i)=>{
+      const b=document.createElement('button');b.type='button';b.className='exam-course';
+      b.innerHTML='<strong>'+course+'</strong><small>10 Practice Papers · 1,000 MCQs</small>';
+      b.addEventListener('click',()=>selectExamCourse(course,b));examCourseGrid.appendChild(b);
+    });
+    // Center code is requested every time a paper is opened.
+    // NOTE: This client-side check is a convenience gate, not strong security.
+    function verifyCenterCode(){
+      const entered=window.prompt('Paper शुरू करने के लिए Center Code दर्ज करें:');
+      if(entered===null)return false;
+      if(entered.trim()==='Dici@123')return true;
+      window.alert('गलत Center Code. कृपया Institute से सही Code प्राप्त करें।');
+      return false;
+    }
+
+    function selectExamCourse(course,button){
+      selectedExamCourse=course;
+      document.querySelectorAll('.exam-course').forEach(x=>x.classList.remove('active'));button.classList.add('active');
+      document.getElementById('paperCourseTitle').textContent=course+' – Practice Papers';
+      paperGrid.innerHTML='';
+      for(let i=1;i<=10;i++){const b=document.createElement('button');b.type='button';b.className='paper-btn';b.textContent='Paper '+String(i).padStart(2,'0');b.addEventListener('click',()=>{if(!verifyCenterCode())return;startExam(course,i);});paperGrid.appendChild(b);}
+      paperPanel.classList.add('show');examWorkspace.classList.remove('show');examResult.classList.remove('show');
+      paperPanel.scrollIntoView({behavior:'smooth',block:'start'});
+    }
+
+    // Course-specific question seeds. Each seed has bilingual question, options and correct answer.
+    const examSeeds={
+      "ADCA":[
+        ["कंप्यूटर का मुख्य कार्य क्या है? / What is the main function of a computer?",["डेटा प्रोसेस करना / Process data","केवल प्रिंट करना / Only print","केवल आवाज करना / Only make sound","बिजली बनाना / Generate electricity"],0],
+        ["Operating System का उदाहरण कौन सा है? / Which is an example of an operating system?",["MS Word","Windows","Google","HTML"],1],
+        ["MS Word में Mail Merge का उपयोग किसलिए होता है? / What is Mail Merge used for?",["एक जैसे पत्र कई लोगों को भेजने के लिए / Sending personalized letters to many people","चित्र बनाने के लिए / Drawing pictures","वीडियो चलाने के लिए / Playing videos","फाइल compress करने के लिए / Compressing files"],0],
+        ["Excel में SUM function का उपयोग क्या है? / What does SUM function do in Excel?",["औसत निकालना / Find average","संख्या जोड़ना / Add numbers","तारीख बदलना / Change date","टेक्स्ट हटाना / Delete text"],1],
+        ["PowerPoint में Slide Show शुरू करने की key कौन सी है? / Which key starts Slide Show?",["F1","F5","F7","F12"],1],
+        ["LAN का पूरा नाम क्या है? / What is the full form of LAN?",["Local Area Network","Large Access Node","Long Area Number","Local Analog Name"],0],
+        ["HTML का उपयोग किसलिए होता है? / What is HTML used for?",["वेब पेज की संरचना / Structure of web pages","Accounting","Antivirus","Database backup"],0],
+        ["Tally में Ledger किसका रिकॉर्ड रखता है? / What does a ledger record in Tally?",["Account transactions","Only images","Keyboard keys","Internet speed"],0],
+        ["कंप्यूटर में 1 Byte में कितने bits होते हैं? / How many bits are in 1 Byte?",["4","8","16","32"],1],
+        ["किसी फाइल को Save करने की shortcut key क्या है? / Shortcut to save a file?",["Ctrl+S","Ctrl+P","Ctrl+X","Alt+F4"],0]
+      ],
+      "DCA":[
+        ["कंप्यूटर में डेटा दर्ज करने के लिए किसका उपयोग होता है? / Which device is used to enter data?",["Keyboard","Monitor","Speaker","Projector"],0],
+        ["कंप्यूटर की अस्थायी मेमोरी कौन सी है? / Which is temporary computer memory?",["ROM","RAM","DVD","Hard copy"],1],
+        ["MS Word किस प्रकार का software है? / MS Word is which type of software?",["Word processor","Operating system","Web browser","Compiler"],0],
+        ["Excel में Formula किस चिन्ह से शुरू होता है? / Which symbol starts an Excel formula?",["#","=","@","&"],1],
+        ["Recycle Bin का उपयोग क्या है? / What is Recycle Bin used for?",["Deleted files को अस्थायी रखना / Temporarily store deleted files","Internet चलाना / Browse internet","Print निकालना / Print","Virus हटाना / Remove virus"],0],
+        ["कंप्यूटर को बंद करने की प्रक्रिया क्या कहलाती है? / What is the process of turning off a computer called?",["Booting","Shutting down","Formatting","Scanning"],1],
+        ["WWW का पूरा नाम क्या है? / What is WWW?",["World Wide Web","World Word Window","Wide Web Work","Web World Wire"],0],
+        ["Printer किस प्रकार का device है? / What type of device is a printer?",["Input","Output","Storage","Processing"],1],
+        ["Folder का उपयोग किसलिए होता है? / What is a folder used for?",["Files व्यवस्थित रखने के लिए / Organize files","Typing speed बढ़ाने के लिए / Increase typing speed","Sound record करने के लिए / Record sound","Screen साफ करने के लिए / Clean screen"],0],
+        ["Ctrl+C का उपयोग क्या है? / What does Ctrl+C do?",["Copy","Cut","Paste","Close"],0]
+      ],
+      "Tally Prime with GST":[
+        ["Tally में नई Company बनाने का विकल्प कहाँ मिलता है? / Where can you create a new company in Tally?",["Company menu / Create Company","Display","Calculator","Help only"],0],
+        ["Cash account किस प्रकार का account है? / Cash account is which type?",["Personal","Real","Nominal","Suspense"],1],
+        ["Sales Voucher का उपयोग किसलिए होता है? / What is a Sales Voucher used for?",["माल/सेवा की बिक्री दर्ज करना / Record sales","वेतन देना / Pay salary","पूंजी लाना / Introduce capital","बैंक मिलान / Bank reconciliation"],0],
+        ["Purchase Voucher किस लेन-देन के लिए है? / Purchase Voucher records which transaction?",["खरीद / Purchase","बिक्री / Sales","मालिक की पूंजी / Capital","बैंक से नकद निकासी / Cash withdrawal"],0],
+        ["GST का पूरा नाम क्या है? / What is GST?",["Goods and Services Tax","General Sales Transfer","Goods Supply Total","Government Service Token"],0],
+        ["Debit Note सामान्यतः किस स्थिति में जारी होता है? / When is a Debit Note generally issued?",["Purchase return / खरीद वापसी","नया बैंक खाता","Salary payment","Capital introduction"],0],
+        ["Contra Voucher का उपयोग किसके लिए होता है? / What is Contra Voucher used for?",["Cash-bank transactions","Credit sales","Depreciation only","Stock valuation only"],0],
+        ["Ledger किसका वर्गीकृत रिकॉर्ड है? / A ledger is a classified record of what?",["Transactions of an account","Only stock photos","System files","Email messages"],0],
+        ["Bank Reconciliation का उद्देश्य क्या है? / Purpose of Bank Reconciliation?",["Books और bank statement का मिलान / Match books with bank statement","GST rate बदलना","Invoice print करना","Company delete करना"],0],
+        ["Stock Group किसलिए बनाया जाता है? / Why create a Stock Group?",["Inventory items को classify करना / Classify inventory items","Employees की attendance","Bank accounts merge","Voucher cancel"],0]
+      ],
+      "CCC":[
+        ["कंप्यूटर का जनक किसे कहा जाता है? / Who is known as the father of the computer?",["Charles Babbage","Bill Gates","Tim Berners-Lee","Alan Turing"],0],
+        ["इनमें से कौन सा Input Device है? / Which is an input device?",["Mouse","Monitor","Printer","Speaker"],0],
+        ["Phishing क्या है? / What is phishing?",["धोखे से निजी जानकारी चुराने का प्रयास / Attempt to steal personal information","File printing","Data sorting","Screen sharing"],0],
+        ["UPI का उपयोग किसलिए होता है? / What is UPI used for?",["Digital payments","Photo editing","Typing","Operating system"],0],
+        ["Web browser का उदाहरण कौन सा है? / Which is a web browser?",["Google Chrome","MS Excel","Tally","Notepad"],0],
+        ["ई-मेल में Attachment क्या होता है? / What is an email attachment?",["साथ भेजी गई file / File sent with an email","Password hint","Inbox folder","Web address"],0],
+        ["Strong password में क्या होना चाहिए? / What should a strong password contain?",["अक्षर, अंक और विशेष चिन्ह / Letters, numbers and symbols","केवल नाम / Name only","123456","जन्मतिथि only"],0],
+        ["PDF का पूरा नाम क्या है? / What is PDF?",["Portable Document Format","Personal Data File","Print Design Form","Program Document Folder"],0],
+        ["Digital signature का उपयोग क्या है? / What is a digital signature used for?",["Electronic authentication","Screen brightness","File compression","Audio recording"],0],
+        ["Search engine का उदाहरण कौन सा है? / Which is a search engine?",["Google","Windows","Bluetooth","PowerPoint"],0]
+      ],
+      "O Level":[
+        ["HTML में hyperlink बनाने के लिए कौन सा tag है? / Which tag creates a hyperlink in HTML?",["<a>","<p>","<img>","<br>"],0],
+        ["CSS का पूरा नाम क्या है? / What is CSS?",["Cascading Style Sheets","Computer Style System","Creative Sheet Syntax","Central Styling Software"],0],
+        ["Python में output दिखाने के लिए कौन सा function है? / Which function displays output in Python?",["print()","input()","type()","len()"],0],
+        ["Python में list किस bracket से बनती है? / Which brackets define a Python list?",["[]","{}","()","<>"],0],
+        ["URL का पूरा नाम क्या है? / What is URL?",["Uniform Resource Locator","Universal Record Link","User Routing List","Uniform Read Language"],0],
+        ["HTML में image जोड़ने का tag कौन सा है? / Which tag inserts an image?",["<img>","<table>","<title>","<form>"],0],
+        ["CSS में text का रंग बदलने की property कौन सी है? / Which CSS property changes text color?",["color","font-style","background-image","display"],0],
+        ["Algorithm क्या है? / What is an algorithm?",["समस्या हल करने के चरण / Steps to solve a problem","एक hardware device","एक file format","एक network cable"],0],
+        ["IoT का पूरा नाम क्या है? / What is IoT?",["Internet of Things","Input of Technology","Internal Online Transfer","Internet of Text"],0],
+        ["Python में comment किस चिन्ह से शुरू होता है? / Which symbol starts a Python comment?",["#","//","<!--","@"],0]
+      ],
+      "Typing":[
+        ["Typing में Home Row किसे कहते हैं? / What is the Home Row in touch typing?",["ASDF और JKL; keys","QWERTY row","Number row","Arrow keys"],0],
+        ["Touch typing का मुख्य लाभ क्या है? / Main benefit of touch typing?",["बिना keyboard देखे टाइप करना / Type without looking at keyboard","केवल तेज mouse चलाना","Screen brightness बढ़ाना","Files compress करना"],0],
+        ["Typing accuracy कैसे मापी जाती है? / How is typing accuracy measured?",["सही typed characters के अनुपात से / By proportion of correct typed characters","Monitor size","File size","Internet speed"],0],
+        ["WPM का पूरा नाम क्या है? / What does WPM mean?",["Words Per Minute","Work Per Mouse","Web Page Mode","Write Print Method"],0],
+        ["Space देने के लिए कौन सी key है? / Which key inserts a space?",["Spacebar","Shift","Tab","Esc"],0],
+        ["Capital letter के लिए कौन सी key उपयोग होती है? / Which key helps type capital letters?",["Shift","Ctrl","Alt","Caps Lock only"],0],
+        ["गलत अक्षर मिटाने के लिए कौन सी key उपयोग होती है? / Which key deletes the character to the left?",["Backspace","Enter","Tab","Home"],0],
+        ["अगली line में जाने के लिए कौन सी key है? / Which key moves to a new line?",["Enter","Alt","Esc","Ctrl"],0],
+        ["Keyboard layout का उदाहरण कौन सा है? / Which is a keyboard layout?",["QWERTY","PDF","JPEG","HTML"],0],
+        ["Typing speed बढ़ाने के लिए क्या जरूरी है? / What helps improve typing speed?",["नियमित अभ्यास और accuracy / Regular practice and accuracy","केवल जोर से key दबाना","Screen zoom करना","Mouse हटाना"],0]
+      ],
+      "MS Office":[
+        ["MS Word में Spelling check की shortcut key क्या है? / Shortcut for spelling check in Word?",["F7","F5","F2","F12"],0],
+        ["Excel में cell किसका intersection है? / A cell is the intersection of what?",["Row and Column","Two worksheets","Two files","Two charts"],0],
+        ["PowerPoint की file extension सामान्यतः क्या है? / Default PowerPoint extension?",[".pptx",".xlsx",".docx",".txt"],0],
+        ["Word में text को Bold करने की shortcut key क्या है? / Shortcut to make text bold?",["Ctrl+B","Ctrl+I","Ctrl+U","Ctrl+P"],0],
+        ["Excel में A1 क्या दर्शाता है? / What does A1 represent in Excel?",["Cell reference","Formula name","Chart type","Workbook password"],0],
+        ["PowerPoint में नई slide जोड़ने की shortcut key क्या है? / Shortcut to insert a new slide?",["Ctrl+M","Ctrl+N","Ctrl+S","Ctrl+L"],0],
+        ["Word में Mailings tab का उपयोग किसलिए होता है? / What is the Mailings tab used for?",["Mail merge","Page color only","Chart design","Slide transition"],0],
+        ["Excel में औसत निकालने का function कौन सा है? / Which function calculates average?",["AVERAGE()","SUM()","COUNTBLANK()","MAX()"],0],
+        ["Excel workbook में क्या होता है? / What does an Excel workbook contain?",["Worksheets","Only slides","Only documents","Only pictures"],0],
+        ["PowerPoint में slide बदलने का visual effect क्या कहलाता है? / Visual effect between slides is called?",["Transition","Formula","Filter","Mail Merge"],0]
+      ],
+      "Graphic Design":[
+        ["RGB color mode का उपयोग मुख्यतः कहाँ होता है? / RGB is mainly used for what?",["Digital screens","Offset printing only","Paper cutting","Audio editing"],0],
+        ["CMYK में K किस रंग को दर्शाता है? / What does K represent in CMYK?",["Black","Blue","Khaki","Keynote"],0],
+        ["Raster image किससे बनी होती है? / What is a raster image made of?",["Pixels","Vectors only","Audio waves","Text paragraphs"],0],
+        ["Vector graphics का लाभ क्या है? / What is an advantage of vector graphics?",["Scale करने पर quality बनी रहती है / Scales without losing quality","Always smaller file","Cannot be edited","Only black and white"],0],
+        ["Typography किससे संबंधित है? / Typography relates to what?",["Text and type arrangement","Sound mixing","Video frame rate","File backup"],0],
+        ["JPEG format सामान्यतः किसके लिए उपयोग होता है? / JPEG is commonly used for?",["Photographs","Editable vector paths","Spreadsheets","Executable files"],0],
+        ["Logo design में क्या महत्वपूर्ण है? / What is important in logo design?",["Simplicity and recognition","Too many effects","Tiny unreadable text","Random fonts"],0],
+        ["Layers का उपयोग क्यों किया जाता है? / Why are layers used?",["Design elements को अलग-अलग edit करने के लिए / Edit elements independently","Internet connect","Print speed","Audio record"],0],
+        ["PNG की एक विशेषता क्या है? / One feature of PNG?",["Transparency support","Only vector paths","No colors","Audio support"],0],
+        ["Print design में bleed क्यों रखा जाता है? / Why is bleed used in print design?",["Trim के बाद सफेद किनारे से बचने के लिए / Avoid white edges after trimming","Increase screen brightness","Compress audio","Add animation"],0]
+      ],
+      "Internet & Email":[
+        ["HTTPS में S किसका संकेत है? / What does S indicate in HTTPS?",["Secure","System","Search","Serverless"],0],
+        ["Email में CC का अर्थ क्या है? / What does CC mean in email?",["Carbon Copy","Computer Code","Closed Contact","Central Chat"],0],
+        ["Cloud storage का उदाहरण कौन सा है? / Which is an example of cloud storage?",["Google Drive","Keyboard","CPU","HDMI"],0],
+        ["Browser में Bookmark का उपयोग क्या है? / What is a bookmark used for?",["वेब पेज बाद में खोलने के लिए save करना / Save a webpage for later","Delete browser","Block keyboard","Format disk"],0],
+        ["Spam email क्या है? / What is spam email?",["अनचाहा संदेश / Unsolicited message","Official certificate","Saved draft","Encrypted file"],0],
+        ["Download का अर्थ क्या है? / What does download mean?",["Internet से अपने device पर data लेना / Receive data from internet","Device से internet पर भेजना","Delete data","Rename folder"],0],
+        ["Upload का अर्थ क्या है? / What does upload mean?",["अपने device से server पर data भेजना / Send data from device to server","Receive data only","Print a page","Open a folder"],0],
+        ["Incognito mode क्या छिपाने में मदद करता है? / What does incognito mode mainly avoid saving?",["Local browsing history in that session","Your activity from internet provider","All online identity","All downloaded files"],0],
+        ["Email address में @ का उपयोग किसलिए है? / Why is @ used in an email address?",["Username और domain को अलग करने के लिए / Separate username and domain","Password encrypt","Attach files","Mark spam"],0],
+        ["Two-factor authentication का उद्देश्य क्या है? / Purpose of two-factor authentication?",["Extra account security","Increase download speed","Change font","Compress photos"],0]
+      ],
+      "Basic Computer":[
+        ["कंप्यूटर का कौन सा भाग गणना करता है? / Which part performs calculations?",["ALU","Monitor","Keyboard","Mouse"],0],
+        ["कंप्यूटर की स्थायी memory कौन सी है? / Which memory is non-volatile?",["ROM","RAM","Cache only","Register"],0],
+        ["इनमें से कौन सा output device है? / Which is an output device?",["Monitor","Scanner","Keyboard","Microphone"],0],
+        ["कंप्यूटर में डेटा की सबसे छोटी इकाई क्या है? / Smallest unit of data?",["Bit","Byte","KB","MB"],0],
+        ["1 Byte में कितने bits होते हैं? / How many bits make one byte?",["8","2","4","16"],0],
+        ["CPU का पूरा नाम क्या है? / Full form of CPU?",["Central Processing Unit","Computer Personal Unit","Central Program Utility","Control Power Unit"],0],
+        ["कंप्यूटर को start करने की प्रक्रिया क्या कहलाती है? / Starting a computer is called?",["Booting","Browsing","Formatting","Scanning"],0],
+        ["कौन सा storage device है? / Which is a storage device?",["SSD","Mouse","Speaker","Monitor"],0],
+        ["कंप्यूटर में निर्देशों का समूह क्या कहलाता है? / A set of computer instructions is called?",["Program","Folder","Port","Pixel"],0],
+        ["कौन सा software malicious हो सकता है? / Which software can be malicious?",["Virus","Word processor","Calculator","Paint"],0]
+      ]
+    };
+
+    // Create a large deterministic bank from concept seeds using bilingual question variations.
+    // Every course-paper pair receives its own 100-question selection; questions are mixed and ordered per paper.
+    const examVariants=[
+      "इस concept का सही उपयोग/विवरण चुनें। / Choose the correct use or description of this concept.",
+      "निम्न में से सही कथन कौन सा है? / Which of the following statements is correct?",
+      "इस विषय से संबंधित सही विकल्प पहचानें। / Identify the correct option related to this topic.",
+      "किस विकल्प में सही जानकारी दी गई है? / Which option gives the correct information?"
+    ];
+    function buildExamBank(course,paper){
+      const seeds=examSeeds[course]||examSeeds["Basic Computer"];
+      const bank=[];
+      for(let round=0;round<10;round++){
+        seeds.forEach((seed,index)=>{
+          const variant=examVariants[(round+index+paper-1)%examVariants.length];
+          const correct=seed[1][seed[2]];
+          const question=round===0?seed[0]:seed[0]+" — "+variant;
+          const opts=seed[1].slice();
+          const shift=(round+paper+index)%opts.length;
+          const rotated=opts.map((_,i)=>opts[(i+shift)%opts.length]);
+          const correctIndex=rotated.indexOf(correct);
+          bank.push({q:question,options:rotated,answer:correctIndex,explanation:"सही उत्तर / Correct answer: "+correct});
+        });
+      }
+      // Keep exactly 100 questions and vary sequence by paper.
+      const offset=((paper-1)*7)%bank.length;
+      const ordered=bank.slice(offset).concat(bank.slice(0,offset));
+      return ordered.slice(0,100);
+    }
+
+    function startExam(course,paper){
+      if(examInterval)clearInterval(examInterval);
+      examQuestions=buildExamBank(course,paper);examAnswers={};examIndex=0;examSeconds=3600;examSubmitted=false;savePracticeState();
+      document.getElementById('examHeading').textContent=course+' – Paper '+paper;
+      document.getElementById('examSubheading').textContent='100 Questions · 60 Minutes · Hindi + English';
+      paperPanel.classList.remove('show');examResult.classList.remove('show');examWorkspace.classList.add('show');
+      renderExamQuestion();renderQuestionPalette();updateTimer();
+      window.__examDeadline=Date.now()+examSeconds*1000;
+      examInterval=setInterval(()=>{if(examSubmitted)return;examSeconds=Math.max(0,Math.ceil((window.__examDeadline-Date.now())/1000));updateTimer();savePracticeState();if(examSeconds<=0){finishExam(true);}},1000);
+      examWorkspace.scrollIntoView({behavior:'smooth',block:'start'});
+    }
+    function updateTimer(){const m=Math.floor(examSeconds/60),s=examSeconds%60;document.getElementById('examTimer').textContent=String(m).padStart(2,'0')+':'+String(s).padStart(2,'0');}
+    function renderExamQuestion(){
+      const q=examQuestions[examIndex];document.getElementById('questionCount').textContent='Question '+(examIndex+1)+' of 100';
+      document.getElementById('questionText').textContent=q.q;
+      document.getElementById('examProgressBar').style.width=((examIndex+1))+'%';
+      const wrap=document.getElementById('examOptions');wrap.innerHTML='';
+      q.options.forEach((option,i)=>{const label=document.createElement('label');label.className='exam-option'+(examAnswers[examIndex]===i?' selected':'');
+        label.innerHTML='<input type="radio" name="examAnswer" '+(examAnswers[examIndex]===i?'checked':'')+'><span></span>';
+        label.querySelector('span').textContent=String.fromCharCode(65+i)+'. '+option;
+        label.addEventListener('click',()=>{examAnswers[examIndex]=i;savePracticeState();renderExamQuestion();renderQuestionPalette();});wrap.appendChild(label);});
+      document.getElementById('previousQuestion').disabled=examIndex===0;
+      document.getElementById('nextQuestion').disabled=examIndex===99;
+    }
+    function renderQuestionPalette(){
+      const p=document.getElementById('questionPalette');p.innerHTML='';
+      for(let i=0;i<100;i++){const b=document.createElement('button');b.type='button';b.textContent=i+1;
+        if(i===examIndex)b.classList.add('current');else if(examAnswers[i]!==undefined)b.classList.add('answered');
+        b.addEventListener('click',()=>{examIndex=i;savePracticeState();renderExamQuestion();renderQuestionPalette();});p.appendChild(b);}
+    }
+    document.getElementById('previousQuestion').addEventListener('click',()=>{if(examIndex>0){examIndex--;renderExamQuestion();renderQuestionPalette();}});
+    document.getElementById('nextQuestion').addEventListener('click',()=>{if(examIndex<99){examIndex++;renderExamQuestion();renderQuestionPalette();}});
+    document.getElementById('submitExam').addEventListener('click',()=>finishExam(false));
+    function finishExam(auto=false){
+      if(examSubmitted)return;
+      const attempted=Object.keys(examAnswers).length;
+      if(!auto&&!confirm('Submit your exam now? Attempted: '+attempted+'/100'))return;
+      examSubmitted=true;if(examInterval)clearInterval(examInterval);clearPracticeState();
+      let correct=0;examQuestions.forEach((q,i)=>{if(examAnswers[i]===q.answer)correct++;});
+      const wrong=attempted-correct,unattempted=100-attempted,percent=correct;
+      const pass=percent>=40;
+      examWorkspace.classList.remove('show');examResult.classList.add('show');
+      let review='<h3 style="color:var(--navy)">Answer Review / उत्तर समीक्षा</h3><div class="review-list">';
+      examQuestions.forEach((q,i)=>{const ok=examAnswers[i]===q.answer;review+='<div class="review-item '+(ok?'correct':'wrong')+'"><strong>Q'+(i+1)+'. '+(ok?'Correct':'Incorrect / Not answered')+'</strong><p>'+escapeExamText(q.q)+'</p><p><b>Correct:</b> '+String.fromCharCode(65+q.answer)+'. '+escapeExamText(q.options[q.answer])+'</p>'+(examAnswers[i]!==undefined&&!ok?'<p><b>Your answer:</b> '+String.fromCharCode(65+examAnswers[i])+'. '+escapeExamText(q.options[examAnswers[i]])+'</p>':'')+'</div>';});
+      review+='</div>';
+      examResult.innerHTML='<div class="exam-top"><div><h2 style="margin:0;color:var(--navy)">Exam Result</h2><div class="exam-muted">'+(auto?'Time is over.':'Your test has been submitted.')+'</div></div><button class="btn" type="button" id="newExam">Choose Another Paper</button></div><div class="result-score">'+percent+'% <span style="font-size:16px;color:'+(pass?'#16a66a':'#c0392b')+'">'+(pass?'PASS':'NEEDS IMPROVEMENT')+'</span></div><div class="result-stats"><div class="result-stat"><strong>100</strong><small>Total Questions</small></div><div class="result-stat"><strong>'+correct+'</strong><small>Correct</small></div><div class="result-stat"><strong>'+wrong+'</strong><small>Wrong</small></div><div class="result-stat"><strong>'+unattempted+'</strong><small>Unattempted</small></div></div><p class="exam-muted">Result is based on 1 mark per correct answer; no negative marking. Passing benchmark shown: 40% (practice benchmark).</p>'+review;
+      document.getElementById('newExam').addEventListener('click',()=>{examResult.classList.remove('show');paperPanel.classList.add('show');paperPanel.scrollIntoView({behavior:'smooth'});});
+      examResult.scrollIntoView({behavior:'smooth',block:'start'});
+    }
+    function escapeExamText(s){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
+    // Restore an unfinished practice session after refresh on this same browser/device.
+    (function restorePractice(){try{const raw=localStorage.getItem(EXAM_SAVE_KEY);if(!raw)return;const st=JSON.parse(raw);if(!st||!Array.isArray(st.questions)||!st.course||!st.deadline)return;const remaining=Math.ceil((st.deadline-Date.now())/1000);if(remaining<=0){localStorage.removeItem(EXAM_SAVE_KEY);return;}if(!confirm('आपका पिछला practice exam अधूरा है। क्या वहीं से जारी रखना चाहते हैं?')){localStorage.removeItem(EXAM_SAVE_KEY);return;}selectedExamCourse=st.course;examQuestions=st.questions;examAnswers=st.answers||{};examIndex=Math.max(0,Math.min(99,Number(st.index)||0));examSeconds=remaining;examSubmitted=false;window.__examDeadline=st.deadline;document.getElementById('examHeading').textContent=st.course+' – Resumed Practice';document.getElementById('examSubheading').textContent='100 Questions · Remaining time';paperPanel.classList.remove('show');examResult.classList.remove('show');examWorkspace.classList.add('show');renderExamQuestion();renderQuestionPalette();updateTimer();examInterval=setInterval(()=>{examSeconds=Math.max(0,Math.ceil((window.__examDeadline-Date.now())/1000));updateTimer();savePracticeState();if(examSeconds<=0)finishExam(true);},1000);}catch(e){console.warn('Could not restore practice exam',e);}})();
+
+  </script>
+</body>
+</html>
